@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I’m Brian Laban 👋
 
-<!--
-**Labn8/Labn8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Cybersecurity | Security Operations & Detection Engineering | Nairobi, Kenya**
 
-Here are some ideas to get you started:
+I build hands-on security labs, test detections against simulated attacks, and document what worked, what broke and how I fixed it.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛡️ Featured projects
+
+### [Home SOC Lab](https://github.com/Labn8/home-soc-lab)
+A self-built SOC lab with five end-to-end detection and response test cases.
+- Detected SSH brute-force attempts by correlating host logs with network IDS alerts
+- Set up real-time file integrity monitoring and relayed Windows Defender detections into the SIEM
+- Verified automated IP blocking with Wazuh active response and fail2ban
+
+### [Malware Analysis & Detection Engineering](https://github.com/Labn8/malware-analysis-detection-engineering)
+Practical malware analysis, threat detection and MITRE ATT&CK mapping, with documented investigations, detection rules and lessons learned.
+
+## 🧰 Tools and skills
+
+| Area | Tools and techniques |
+|---|---|
+| SIEM and monitoring | Wazuh, log analysis, file integrity monitoring |
+| Network security | Suricata IDS, fail2ban |
+| Systems | Ubuntu Linux, Windows 11, Kali Linux |
+| Detection and analysis | Malware analysis, detection rules, MITRE ATT&CK |
+
+## 📫 Connect
+[Email](machyolaban@gmail.com)
