@@ -6,13 +6,13 @@ I build hands-on security labs, test detections against simulated attacks, and d
 
 ## 🛡️ Featured projects
 
-### SOC Lab
+### SOC Lab.
 A self-built SOC lab with five end-to-end detection and response test cases.
 - Detected SSH brute-force attempts by correlating host logs with network IDS alerts
 - Set up real-time file integrity monitoring and relayed Windows Defender detections into the SIEM
 - Verified automated IP blocking with Wazuh active response and fail2ban
 
-### Pyramid of pain(https://github.com/Labn8/Pyramid-of-pain)
+### Pyramid of pain.
 Practical malware analysis, threat detection and MITRE ATT&CK mapping, with documented investigations, detection rules and lessons learned.
 
 ## 🧰 Tools and skills
