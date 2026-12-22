@@ -6,7 +6,7 @@ I build hands-on security labs, test detections against simulated attacks, and d
 
 ## 🛡️ Featured projects
 
-### [Home SOC Lab](https://github.com/Labn8/home-soc-lab)
+### SOC Lab
 A self-built SOC lab with five end-to-end detection and response test cases.
 - Detected SSH brute-force attempts by correlating host logs with network IDS alerts
 - Set up real-time file integrity monitoring and relayed Windows Defender detections into the SIEM
