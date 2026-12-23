@@ -15,14 +15,18 @@ A self-built SOC lab with five end-to-end detection and response test cases.
 ### Pyramid of pain.
 Practical malware analysis, threat detection and MITRE ATT&CK mapping, with documented investigations, detection rules and lessons learned.
 
+### Alert Triage and Detection Lab
+Triaged Wazuh alerts, simulated attacker behaviour, and closed a detection gap with a tested custom rule.
+
 ## 🧰 Tools and skills
 
 | Area | Tools and techniques |
 |---|---|
-| SIEM and monitoring | Wazuh, log analysis, file integrity monitoring |
+| SIEM and monitoring | Wazuh, Sysmon, Windows Event Logs, log analysis, file integrity monitoring |
 | Network security | Suricata IDS, fail2ban |
 | Systems | Ubuntu Linux, Windows 11, Kali Linux |
-| Detection and analysis | Malware analysis, detection rules, MITRE ATT&CK |
+| Detection and analysis | Alert triage, attack simulation, custom Wazuh rules, malware analysis, MITRE ATT&CK |
+| Scripting and tools | PowerShell, Git, GitHub |
 
 ## 📫 Connect
 [Email](machyolaban@gmail.com)
