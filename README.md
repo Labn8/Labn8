@@ -15,7 +15,7 @@ A self-built SOC lab with five end-to-end detection and response test cases.
 ### Pyramid of pain.
 Practical malware analysis, threat detection and MITRE ATT&CK mapping, with documented investigations, detection rules and lessons learned.
 
-### Alert Triage and Detection Lab
+### Alert Triage and Detection.
 Triaged Wazuh alerts, simulated attacker behaviour, and closed a detection gap with a tested custom rule.
 
 ## 🧰 Tools and skills
